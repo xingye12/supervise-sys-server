@@ -925,7 +925,7 @@
         //先设置完其它的样式，显示一个空的直角坐标轴，然后获取数据后填入数据
         myChart.setOption({
             title: {
-                text: '4NRBDH45 系统负载量实时加载'
+                text: 'O1IKQUZE 系统负载量实时加载'
             },
             tooltip: {},
             legend: {
@@ -967,7 +967,7 @@
 
         // 异步加载json格式数据
         /*<![CDATA[*/
-        var url = "http://localhost:10641/client.json?name=4NRBDH45&start=0&end=1513409978974";
+        var url = "http://localhost:10641/client?name=O1IKQUZE&start=0&end=1513409978974";
         /*]]>*/
 
         $.getJSON(url, function (data) {
@@ -1007,7 +1007,7 @@
             setInterval(function () {
                 /*<![CDATA[*/
                 endTime += 1000;
-                var newurl = "http://localhost:10641/client.json?name=4NRBDH45&start=0&end="+endTime;
+                var newurl = "http://localhost:10641/client?name=O1IKQUZE&start=0&end="+endTime;
                 /*]]>*/
 
                 $.getJSON(newurl, function (data) {
